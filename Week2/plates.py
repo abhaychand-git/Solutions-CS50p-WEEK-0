@@ -1,3 +1,6 @@
+#Problem:
+
+#Sloution:
 def main():
     s = input("Plates: ")
     if is_valid:
